@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**karm1911/karm1911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Karm Chauhan</h1>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Odoo+Engineer;React+and+Node.js+Developer" alt="Typing header" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  This is my secondary account.<br/>
+  My main GitHub profile and projects live on <a href="https://github.com/karm-tech">github.com/karm-tech</a>.
+</p>
+
+</div>
+
+---
+
+### Find me
+
+- Main GitHub: https://github.com/karm-tech
+- LinkedIn: https://www.linkedin.com/in/karm-chauhan-it
+- Email: karm.chauhan.it@gmail.com
+- Portfolio: https://karmchauhan.vercel.app
